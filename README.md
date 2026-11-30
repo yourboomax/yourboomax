@@ -40,7 +40,7 @@ Currently finishing a **Master's in Information Systems (M.Kom)** at Universitas
 - **Web & app development**: websites, web apps, and information systems built to a sensible security standard
 - **Penetration testing**: application and IT infrastructure security testing, finding the gaps before someone else does
 - **Security assessment**: vulnerability analysis, code security audits, and remediation recommendations
-- **Side ventures**: building and running digital products end to end: [Warung Dwi](https://warungdwi.com), [Omnisaku](https://github.com/omnisaku), Dwigital (digital commerce) and WujudKode (IT services / product studio)
+- **Side ventures**: building and running digital products end to end: [Omnisaku](https://omnisaku.com), [Dwigital](https://dwigital.id), [Warung Dwi](https://warungdwi.com) and [WujudKode](https://wujudkode.id) (IT services studio)
 - **Civic tech**: founding and building public-service systems with university teams for the Jambi Smart City Application Challenge 2026
 
 ---
@@ -49,20 +49,48 @@ Currently finishing a **Master's in Information Systems (M.Kom)** at Universitas
 
 | Project | Role | Summary | Link |
 | --- | --- | --- | --- |
-| **Omnisaku** | Founder & Full-stack Developer | Japanese-themed digital commerce platform (Laravel 12 · Tailwind 4): premium accounts, game top-up, social media services & PPOB, member wallet + tiered reseller pricing, affiliate commissions & withdrawals, flash sales, refund flow, support desk, Gemini AI assistant, public REST API with keys & webhooks, QRIS + Binance Pay/USDT | [@omnisaku](https://github.com/omnisaku) |
+| **Omnisaku** | Founder & Full-stack Developer | Japanese-themed digital store (Laravel 12, Tailwind 4, React 19) for premium accounts, game top-ups, bill payments, social media services and AI API keys: member wallet, reseller program, affiliate links, partner REST API with signed webhooks, monthly white-label store rental with CMS and custom domains, Saku AI chat assistant, AI token usage checker (plus a standalone Next.js version), React Cyberpunk and seasonal themes, CI auto-deploy | [omnisaku.com](https://omnisaku.com) · [@omnisaku](https://github.com/omnisaku) |
 | **Warung Dwi** | Owner & Full-stack Developer | Premium digital store (Laravel 13 + PHP 8.5): WhatsApp checkout, dual payment QRIS/USDT, dynamic catalog, admin CMS, bilingual ID/EN | [warungdwi.com](https://warungdwi.com) |
-| **Dwigital** | Founder & Full-stack Developer | Game top-up, digital vouchers & PPOB: Digiflazz/VIPReseller/Buzzerpanel integrations, partner REST API with keys, webhooks & OpenAPI spec, white-label reseller storefronts, buyer-origin map, finance & tax reports, website and app development service, multi payment including QRIS and Binance Pay | [dwigital.id](https://dwigital.id) · [@ciptareka-id](https://github.com/ciptareka-id) |
+| **Dwigital** | Founder & Full-stack Developer | Laravel 12 digital store for premium accounts, AI API keys, game top-ups, social media services and bill payments: AI token checker with a VS Code setup guide, QRIS, wallet and Binance USDT payments, tiered partner and reseller pricing, affiliate program, reseller API with sandbox and OpenAPI docs, supplier catalog sync with backup stock, Claude account monitoring, website rental for partners, fraud protection | [dwigital.id](https://dwigital.id) · [@ciptareka-id](https://github.com/ciptareka-id) |
 | **Breachly** | Founder & Full-stack Developer | CTF & cybersecurity lab platform: 176 live labs, 490 challenges, 20+ categories across web, API, cloud, Active Directory, blue team & DFIR, on 9 isolated Docker servers | *coming soon* |
 | **ToeflLab** | Owner & Full-stack Developer | Free online TOEFL ITP practice: Structure, Reading, Listening, skill diagnostics, timed labs, 140-question full test, score estimation, leaderboard | [toefllab.my.id](https://toefllab.my.id) |
 | **RANTARA** | Founder & Full-stack Developer | Digital waste bank for Jambi Smart City Challenge 2026: Laravel + React 19 PWA, five roles, tamper-proof point ledger, pickup & weighing flow with photo evidence, Gemini-assisted material check, government analytics dashboard | *prototype* |
 | **Jambi Bus Kito** | Founder & Full-stack Developer | Live tracking & ETA for the Trans Bahagia electric bus (Laravel 13 · Filament 5 · Reverb · Leaflet): realtime positions, nearest-stop ETA, web push reminders, delay reports, GTFS open data, "Angso" AI chat assistant, screen-reader & voice navigation | *prototype* |
 | **Eberkah** | Founder & Full-stack Developer | Islamic boarding school management system (Laravel 11): student records, regional masters, user & menu management, public front page with articles and gallery, PDF/Excel exports, QR | [@ciptareka-id](https://github.com/ciptareka-id) |
-| **WujudKode** | Owner & Developer | IT services studio: helping businesses and professionals build digital products that make sense for both the team and the users | - |
+| **WujudKode** | Owner & Developer | IT services studio for websites, web apps and information systems (Laravel 13, Livewire 4): 62-service catalog with pricing packages, consultation form, client portal for project milestones, comments and file downloads, admin panel for inquiries, projects and payments | [wujudkode.id](https://wujudkode.id) |
 | **Fuzzy BWM and TOPSIS DSS** | Researcher & Developer | Decision support system for laboratory assistant selection: Fuzzy BWM + Fuzzy TOPSIS with sensitivity analysis and Monte Carlo simulation (Laravel + MySQL), published in SINTA 2 | *research* |
 | **PTA Jambi** | Security Assessor | Vulnerability assessment & remediation report for an institutional website (OWASP methodology) | - |
 | **Hospital Information System** | Programmer | Enterprise hospital information system (confidential client) | - |
 
 Some client work stays private for confidentiality reasons.
+
+<details>
+<summary><b>Omnisaku: full feature list</b></summary>
+
+- **Buyers**: premium accounts, game top-ups, mobile credit, bills, electricity tokens and social media services in one catalog. Automatic nickname check, Buy Again from history, mandatory read-first popup before payment, daily flash sales, vouchers, instant search, live order feed, invoice lookup, refund estimator, leaderboard, verified reviews, per-order help desk with private attachments.
+- **AI Token Checker and AI products**: free page showing quota, used and remaining tokens, expiry, request count and input/output tokens. Keys are never stored, logged or put in the URL, with a rate limit per IP. Saku-chan mascot reacts to quota state. Illustrated VS Code Custom Endpoint setup guide. Standalone Next.js version with gauges and docs. Multi-model Claude API Key catalog.
+- **Saku AI assistant**: answers buyers 24/7 in natural Indonesian, recommends products with real catalog links, checks order status by Ref ID plus matching WhatsApp number, never sends personal data to the AI, falls back to a backup model when busy.
+- **Payments**: QRIS with transparent fees, virtual accounts, e-wallets, wallet balance or wallet plus QRIS, Binance Pay with live USDT rate, QRIS or bank transfer deposits, refunds to bank or straight to partner balance including API orders.
+- **Members, resellers and API**: WhatsApp and email verification with international numbers, approved reseller program with capital-back guarantee, reseller storefront with own prices and receipts, multi-level affiliate commissions, partner API with signed webhooks, IP whitelist and sandbox keys, OpenAPI docs and CSV price lists.
+- **Website rental**: white-label store from Rp25.000 per month, renewed from balance. Renter panel for products, margins, look, domain and orders. CMS for logo, hero, brand colors, announcements and FAQ. Custom domains after DNS verification. Catalog via Development key, orders via Production key. Demo store and demo panel.
+- **Operations**: live admin notifications plus WhatsApp, email and Discord alerts, Excel product management that applies only changed cells, best-seller report with CSV, live server health charts, rotating Digiflazz and VIP price sync with anti-loss price hints, CI deploy with tests, rollback and daily database backups.
+- **Look, content and security**: digital shrine homepage with torii gate and ema cards, React Cyberpunk theme, scheduled seasonal themes, blog with per-article FAQ, product CTAs and performance reports, rich-result schema, sitemap index, llms.txt, per-product share images, site-cloning tool blocker, anti-fraud, admin 2FA, buyer location by country and city without storing IPs.
+
+</details>
+
+<details>
+<summary><b>Dwigital: full feature list</b></summary>
+
+- **Buyers**: premium accounts, game top-ups, social media services and bill payments in one store. Instant search, Promo page with daily flash sales, read-first popup on every checkout, invoice lookup without login, refund estimator, price list per category with product codes, buyer and visitor origin map by country and region, leaderboard and verified reviews.
+- **AI Token Checker and AI products**: total quota, used, remaining, expiry, request count and input/output tokens with a safe or low status. Keys are not stored, never in the URL, five checks per minute. Illustrated VS Code Custom Endpoint guide. Claude API Key in Classic, Sprint and Unlimited variants. AI chat assistant that also checks order status with WhatsApp verification.
+- **Payments**: automatic QRIS, virtual accounts and e-wallets with payment reminders, partial wallet payment topped up by QRIS, Binance USDT with one TxID per order, bank transfer bills confirmed by admin, branded printable invoices including Claude subscriptions.
+- **Partners, resellers and API**: WhatsApp login, QRIS or transfer deposits, tiered pricing and tiered deposit bonuses, paid reseller program with capital-back days, multi-level affiliate payouts, reseller API with IP whitelist, signed webhooks, sandbox and OpenAPI, short product codes accepted next to variant IDs.
+- **Supplier and catalog**: game, bill and social catalog synced every minute, bulk import of digital products from suppliers, supplier as backup stock when own stock runs out, store prices never overwritten by sync, duplicate merge, auto-hide for broken packages, Excel export and import.
+- **Admin and account monitoring**: daily dashboard with revenue, profit, supplier balance and scheduler status, Notification Center with live popups, Claude account monitoring with private or shared slots, renewals and per-user logout, held Claude packages billed by QRIS or transfer, best sellers, product analytics, UTM sources, profit and tax reports, anti-loss price hints.
+- **Website rental and services**: monthly store rental for partners on the Dwigital catalog with own products, markup, look and domain, rental margins recorded as commission, demo store and panel, website and app development packages.
+- **Look and security**: Standard and Anime Mecha storefront themes, site copier bots blocked, anti-fraud, admin 2FA with owner, admin and marketing roles, encrypted account passwords, sanitized blog content, sitemap, price schema, automatic WebP and daily database backups.
+
+</details>
 
 ---
 
@@ -70,7 +98,7 @@ Some client work stays private for confidentiality reasons.
 
 | Org | What it is | Repositories |
 | --- | --- | --- |
-| [**@omnisaku**](https://github.com/omnisaku) | Japanese-themed digital commerce venture: premium accounts, game top-up, social media services & PPOB on one Laravel platform | `omnisaku` (storefront, member & reseller system, admin panel, public API) |
+| [**@omnisaku**](https://github.com/omnisaku) | Japanese-themed digital commerce venture | `omnisaku` (storefront, member and reseller system, admin panel, public API, website rental, `token-checker` Next.js app) |
 | [**@ciptareka-id**](https://github.com/ciptareka-id) | Product studio for client and in-house systems | `toko-dwigital` (Dwigital commerce platform), `eberkah` (boarding school management), `Toko-Digital` |
 
 
@@ -201,6 +229,7 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 - **Lecturer**: Universitas Nurdin Hamzah, Jambi *(Sep 2026 - Present, part-time, hybrid)*
 - **Information Technology Specialist**: Kementerian Haji dan Umrah Provinsi Jambi *(Aug 2026 - Present, seasonal, hybrid)*
 - **Owner**: Warung Dwi *(2026 - Present, Jambi / Remote)*
+- **Owner & Developer**: WujudKode *(2026 - Present, Jambi / Remote)*
 - **Founder & Developer**: Omnisaku *(2026 - Present, Jambi / Remote)*
 - **Founder & Developer**: Dwigital *(2025 - Present, Jambi)*
 - **Founder & Lead Developer**: RANTARA and Jambi Bus Kito, Jambi Smart City Application Challenge 2026 *(2026)*

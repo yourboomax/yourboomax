@@ -26,11 +26,11 @@
 
 I'm a lecturer at Universitas Nurdin Hamzah, a software engineer, and an information systems researcher. I build secure full-stack web applications, run cybersecurity assessments, and publish research indexed in **SINTA 2**. Some days it's the developer hat, some days the security hat. What matters is that the result is clean, usable, and responsible.
 
-Currently finishing a **Master's in Information Systems (M.Kom)** at Universitas Dinamika Bangsa (GPA 3.89), focused on information security and decision support systems, after graduating with a **Bachelor's in Information Systems (S.Kom)** from Universitas Nurdin Hamzah. Day to day I'm mostly in PHP/Laravel, running assessments with security tooling, and shipping digital products end to end.
+Graduated with a **Master's in Information Systems (M.Kom)** from Universitas Dinamika Bangsa in 2026 (GPA 3.89), focused on information security and decision support systems, after earning a **Bachelor's in Information Systems (S.Kom)** from Universitas Nurdin Hamzah. Day to day I'm mostly in PHP/Laravel, running assessments with security tooling, and shipping digital products end to end.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-8%2B_roles-1b1b18?style=flat-square" alt="8+ roles" />
-  <img src="https://img.shields.io/badge/Projects-12-1b1b18?style=flat-square" alt="12 projects" />
+  <img src="https://img.shields.io/badge/Projects-14-1b1b18?style=flat-square" alt="14 projects" />
   <img src="https://img.shields.io/badge/Tech_Stack-99%2B-1b1b18?style=flat-square" alt="99+ tech stack" />
   <img src="https://img.shields.io/badge/Certifications-11-1b1b18?style=flat-square" alt="11 certifications" />
 </p>
@@ -40,27 +40,29 @@ Currently finishing a **Master's in Information Systems (M.Kom)** at Universitas
 - **Web & app development**: websites, web apps, and information systems built to a sensible security standard
 - **Penetration testing**: application and IT infrastructure security testing, finding the gaps before someone else does
 - **Security assessment**: vulnerability analysis, code security audits, and remediation recommendations
-- **Side ventures**: building and running digital products end to end: [Omnisaku](https://omnisaku.com), [Dwigital](https://dwigital.id), [Warung Dwi](https://warungdwi.com) and [WujudKode](https://wujudkode.id) (IT services studio)
+- **Side ventures**: building and running digital products end to end: [Omnisaku](https://omnisaku.com) (with [Sakuplay](https://sakuplay.id) for games), [Dwigital](https://dwigital.id), [Warung Dwi](https://warungdwi.com) and [WujudKode](https://wujudkode.id) (IT services studio)
 - **Civic tech**: founding and building public-service systems with university teams for the Jambi Smart City Application Challenge 2026
 
 ---
 
 ### 🚀 Projects
 
-| Project | Role | Summary | Link |
-| --- | --- | --- | --- |
-| **Omnisaku** | Founder & Full-stack Developer | Japanese-themed digital store (Laravel 12, Tailwind 4, React 19) for premium accounts, game top-ups, bill payments, social media services and AI API keys: member wallet, reseller program, affiliate links, partner REST API with signed webhooks, monthly white-label store rental with CMS and custom domains, Saku AI chat assistant, AI token usage checker (plus a standalone Next.js version), React Cyberpunk and seasonal themes, CI auto-deploy | [omnisaku.com](https://omnisaku.com) · [@omnisaku](https://github.com/omnisaku) |
-| **Warung Dwi** | Owner & Full-stack Developer | Premium digital store (Laravel 13 + PHP 8.5): WhatsApp checkout, dual payment QRIS/USDT, dynamic catalog, admin CMS, bilingual ID/EN | [warungdwi.com](https://warungdwi.com) |
-| **Dwigital** | Founder & Full-stack Developer | Laravel 12 digital store for premium accounts, AI API keys, game top-ups, social media services and bill payments: AI token checker with a VS Code setup guide, QRIS, wallet and Binance USDT payments, tiered partner and reseller pricing, affiliate program, reseller API with sandbox and OpenAPI docs, supplier catalog sync with backup stock, Claude account monitoring, website rental for partners, fraud protection | [dwigital.id](https://dwigital.id) · [@ciptareka-id](https://github.com/ciptareka-id) |
-| **Breachly** | Founder & Full-stack Developer | CTF & cybersecurity lab platform: 176 live labs, 490 challenges, 20+ categories across web, API, cloud, Active Directory, blue team & DFIR, on 9 isolated Docker servers | *coming soon* |
-| **ToeflLab** | Owner & Full-stack Developer | Free online TOEFL ITP practice: Structure, Reading, Listening, skill diagnostics, timed labs, 140-question full test, score estimation, leaderboard | [toefllab.my.id](https://toefllab.my.id) |
-| **RANTARA** | Founder & Full-stack Developer | Digital waste bank for Jambi Smart City Challenge 2026: Laravel + React 19 PWA, five roles, tamper-proof point ledger, pickup & weighing flow with photo evidence, Gemini-assisted material check, government analytics dashboard | *prototype* |
-| **Jambi Bus Kito** | Founder & Full-stack Developer | Live tracking & ETA for the Trans Bahagia electric bus (Laravel 13 · Filament 5 · Reverb · Leaflet): realtime positions, nearest-stop ETA, web push reminders, delay reports, GTFS open data, "Angso" AI chat assistant, screen-reader & voice navigation | *prototype* |
-| **Eberkah** | Founder & Full-stack Developer | Islamic boarding school management system (Laravel 11): student records, regional masters, user & menu management, public front page with articles and gallery, PDF/Excel exports, QR | [@ciptareka-id](https://github.com/ciptareka-id) |
-| **WujudKode** | Owner & Developer | IT services studio for websites, web apps and information systems (Laravel 13, Livewire 4): 62-service catalog with pricing packages, consultation form, client portal for project milestones, comments and file downloads, admin panel for inquiries, projects and payments | [wujudkode.id](https://wujudkode.id) |
-| **Fuzzy BWM and TOPSIS DSS** | Researcher & Developer | Decision support system for laboratory assistant selection: Fuzzy BWM + Fuzzy TOPSIS with sensitivity analysis and Monte Carlo simulation (Laravel + MySQL), published in SINTA 2 | *research* |
-| **PTA Jambi** | Security Assessor | Vulnerability assessment & remediation report for an institutional website (OWASP methodology) | - |
-| **Hospital Information System** | Programmer | Enterprise hospital information system (confidential client) | - |
+| Project                         | Role                                    | Summary                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Link                                                                                  |
+| ------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **Omnisaku**                    | Founder & Full-stack Developer          | Japanese-themed digital store (Laravel 12, Tailwind 4, React 19) for premium accounts, game top-ups, bill payments, social media services and AI API keys: member wallet, reseller program, affiliate links, partner REST API with signed webhooks, monthly white-label store rental with CMS and custom domains, Saku AI chat assistant, AI token usage checker (plus a standalone Next.js version), React Cyberpunk and seasonal themes, CI auto-deploy | [omnisaku.com](https://omnisaku.com) · [@omnisaku](https://github.com/omnisaku)       |
+| **Sakuplay**                    | Founder & Full-stack Developer          | Omnisaku's game-focused store (Laravel 12, Inertia, React 19): automatic diamond, UC and voucher top-ups through the Omnisaku reseller API, rank boosting with trackable progress, booster credentials encrypted, visible only to the assigned booster and auto-purged after the order, Tripay payments, HMAC-signed finance reports back to Omnisaku                                                                                                     | [sakuplay.id](https://sakuplay.id) · [@omnisaku](https://github.com/omnisaku)         |
+| **MOKOTOPUP**                   | Full-stack Developer _(client project)_ | Game top-up and premium account store (Laravel 12, Inertia, React 19): Digiflazz catalog with Hometopup failover, Omnisaku digital products, iPaymu payments verified server-side, member wallet, admin panel for orders, guest refunds and content, MLBB calculator                                                                                                                                                                                      | [mokotopup.com](https://mokotopup.com)                                                |
+| **Warung Dwi**                  | Owner & Full-stack Developer            | Premium digital store (Laravel 13 + PHP 8.5): WhatsApp checkout, dual payment QRIS/USDT, dynamic catalog, admin CMS, bilingual ID/EN                                                                                                                                                                                                                                                                                                                      | [warungdwi.com](https://warungdwi.com)                                                |
+| **Dwigital**                    | Founder & Full-stack Developer          | Laravel 12 digital store for premium accounts, AI API keys, game top-ups, social media services and bill payments: AI token checker with a VS Code setup guide, QRIS, wallet and Binance USDT payments, tiered partner and reseller pricing, affiliate program, reseller API with sandbox and OpenAPI docs, supplier catalog sync with backup stock, Claude account monitoring, website rental for partners, fraud protection                             | [dwigital.id](https://dwigital.id) · [@ciptareka-id](https://github.com/ciptareka-id) |
+| **Breachly**                    | Founder & Full-stack Developer          | CTF & cybersecurity lab platform: 176 live labs, 490 challenges, 20+ categories across web, API, cloud, Active Directory, blue team & DFIR, on 9 isolated Docker servers                                                                                                                                                                                                                                                                                  | _coming soon_                                                                         |
+| **ToeflLab**                    | Owner & Full-stack Developer            | Free online TOEFL ITP practice: Structure, Reading, Listening, skill diagnostics, timed labs, 140-question full test, score estimation, leaderboard                                                                                                                                                                                                                                                                                                       | [toefllab.my.id](https://toefllab.my.id)                                              |
+| **RANTARA**                     | Founder & Full-stack Developer          | Digital waste bank for Jambi Smart City Challenge 2026: Laravel + React 19 PWA, five roles, tamper-proof point ledger, pickup & weighing flow with photo evidence, Gemini-assisted material check, government analytics dashboard                                                                                                                                                                                                                         | _prototype_                                                                           |
+| **Jambi Bus Kito**              | Founder & Full-stack Developer          | Live tracking & ETA for the Trans Bahagia electric bus (Laravel 13 · Filament 5 · Reverb · Leaflet): realtime positions, nearest-stop ETA, web push reminders, delay reports, GTFS open data, "Angso" AI chat assistant, screen-reader & voice navigation                                                                                                                                                                                                 | _prototype_                                                                           |
+| **Eberkah**                     | Founder & Full-stack Developer          | Islamic boarding school management system (Laravel 11): student records, regional masters, user & menu management, public front page with articles and gallery, PDF/Excel exports, QR                                                                                                                                                                                                                                                                     | [@ciptareka-id](https://github.com/ciptareka-id)                                      |
+| **WujudKode**                   | Owner & Developer                       | IT services studio for websites, web apps and information systems (Laravel 13, Livewire 4): 62-service catalog with pricing packages, consultation form, client portal for project milestones, comments and file downloads, admin panel for inquiries, projects and payments                                                                                                                                                                              | [wujudkode.id](https://wujudkode.id)                                                  |
+| **Fuzzy BWM and TOPSIS DSS**    | Researcher & Developer                  | Decision support system for laboratory assistant selection: Fuzzy BWM + Fuzzy TOPSIS with sensitivity analysis and Monte Carlo simulation (Laravel + MySQL), published in SINTA 2                                                                                                                                                                                                                                                                         | _research_                                                                            |
+| **PTA Jambi**                   | Security Assessor                       | Vulnerability assessment & remediation report for an institutional website (OWASP methodology)                                                                                                                                                                                                                                                                                                                                                            | -                                                                                     |
+| **Hospital Information System** | Programmer                              | Enterprise hospital information system (confidential client)                                                                                                                                                                                                                                                                                                                                                                                              | -                                                                                     |
 
 Some client work stays private for confidentiality reasons.
 
@@ -96,11 +98,10 @@ Some client work stays private for confidentiality reasons.
 
 ### 🏢 Organizations
 
-| Org | What it is | Repositories |
-| --- | --- | --- |
-| [**@omnisaku**](https://github.com/omnisaku) | Japanese-themed digital commerce venture | `omnisaku` (storefront, member and reseller system, admin panel, public API, website rental, `token-checker` Next.js app) |
-| [**@ciptareka-id**](https://github.com/ciptareka-id) | Product studio for client and in-house systems | `toko-dwigital` (Dwigital commerce platform), `eberkah` (boarding school management), `Toko-Digital` |
-
+| Org                                                  | What it is                                     | Repositories                                                                                                                                                                |
+| ---------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**@omnisaku**](https://github.com/omnisaku)         | Japanese-themed digital commerce venture       | `omnisaku` (storefront, member and reseller system, admin panel, public API, website rental, `token-checker` Next.js app), `sakuplay` (game top-up and rank boosting store) |
+| [**@ciptareka-id**](https://github.com/ciptareka-id) | Product studio for client and in-house systems | `toko-dwigital` (Dwigital commerce platform), `eberkah` (boarding school management), `Toko-Digital`                                                                        |
 
 ---
 
@@ -226,30 +227,30 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 
 ### 💼 Experience
 
-- **Lecturer**: Universitas Nurdin Hamzah, Jambi *(Sep 2026 - Present, part-time, hybrid)*
-- **Information Technology Specialist**: Kementerian Haji dan Umrah Provinsi Jambi *(Aug 2026 - Present, seasonal, hybrid)*
-- **Owner**: Warung Dwi *(2026 - Present, Jambi / Remote)*
-- **Owner & Developer**: WujudKode *(2026 - Present, Jambi / Remote)*
-- **Founder & Developer**: Omnisaku *(2026 - Present, Jambi / Remote)*
-- **Founder & Developer**: Dwigital *(2025 - Present, Jambi)*
-- **Founder & Lead Developer**: RANTARA and Jambi Bus Kito, Jambi Smart City Application Challenge 2026 *(2026)*
-- **Programmer**: Rumah Sakit Baiturrahim, Jambi *(Jan - Jun 2025, on-site)*
-- **Vulnerability Assessment**: PTA Jambi *(2025)*
+- **Lecturer**: Universitas Nurdin Hamzah, Jambi _(Sep 2026 - Present, part-time, hybrid)_
+- **Information Technology Specialist**: Kementerian Haji dan Umrah Provinsi Jambi _(Aug 2026 - Present, seasonal, hybrid)_
+- **Owner**: Warung Dwi _(2026 - Present, Jambi / Remote)_
+- **Owner & Developer**: WujudKode _(2026 - Present, Jambi / Remote)_
+- **Founder & Developer**: Omnisaku _(2026 - Present, Jambi / Remote)_
+- **Founder & Developer**: Dwigital _(2025 - Present, Jambi)_
+- **Founder & Lead Developer**: RANTARA and Jambi Bus Kito, Jambi Smart City Application Challenge 2026 _(2026)_
+- **Programmer**: Rumah Sakit Baiturrahim, Jambi _(Jan - Jun 2025, on-site)_
+- **Vulnerability Assessment**: PTA Jambi _(2025)_
 
 ### 🎓 Education & Research
 
-- 🎓 **Master's in Information Systems (M.Kom)**: Universitas Dinamika Bangsa *(Oct 2024 - Nov 2026)*, GPA 3.89, focus on information security & decision support systems
-- 🎓 **Bachelor's in Information Systems (S.Kom)**: Universitas Nurdin Hamzah *(2020 - 2024)*
-- 🏅 Cambridge Assessment Scholarship: University of Cambridge *(2018)*
-- 📄 Publication indexed **SINTA 2**: *"Laboratory Assistant Selection Using Fuzzy BWM and Fuzzy TOPSIS with Sensitivity Analysis and Monte Carlo Simulation"*, Jurnal Teknik Informatika (JUTIF), Vol. 7 No. 4, Aug 2026
+- 🎓 **Master's in Information Systems (M.Kom)**: Universitas Dinamika Bangsa _(Oct 2024 - Nov 2026)_, GPA 3.89, focus on information security & decision support systems
+- 🎓 **Bachelor's in Information Systems (S.Kom)**: Universitas Nurdin Hamzah _(2020 - 2024)_
+- 🏅 Cambridge Assessment Scholarship: University of Cambridge _(2018)_
+- 📄 Publication indexed **SINTA 2**: _"Laboratory Assistant Selection Using Fuzzy BWM and Fuzzy TOPSIS with Sensitivity Analysis and Monte Carlo Simulation"_, Jurnal Teknik Informatika (JUTIF), Vol. 7 No. 4, Aug 2026
 
 ### 📜 Certifications (11 total, highlights below)
 
-- BNSP · LSP Teknologi Digital: **Junior Web Developer** Competency Certificate *(2025)*
-- UNAMA Language Center: **TOEFL Certificate of Achievement**, score 600 *(2026)*
-- Cambridge Assessment English: **ESOL International**, score 100 *(2018)*
-- Universitas Dinamika Bangsa: **M.Kom**, Information Systems *(2026)*
-- Universitas Nurdin Hamzah: **S.Kom**, Information Systems *(2024)*
+- BNSP · LSP Teknologi Digital: **Junior Web Developer** Competency Certificate _(2025)_
+- UNAMA Language Center: **TOEFL Certificate of Achievement**, score 600 _(2026)_
+- Cambridge Assessment English: **ESOL International**, score 100 _(2018)_
+- Universitas Dinamika Bangsa: **M.Kom**, Information Systems _(2026)_
+- Universitas Nurdin Hamzah: **S.Kom**, Information Systems _(2024)_
 
 Full list of 11 certifications: **[dwijatmiko.my.id/#certifications](https://dwijatmiko.my.id/#certifications)**
 

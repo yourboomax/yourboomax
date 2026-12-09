@@ -1,8 +1,12 @@
 <p align="center">
-  <img src="./banner.png" alt="Dwi Jatmiko: Lecturer, Software Engineer, Cybersecurity, Penetration Tester" width="100%" />
+  <img src="./aot/banner.svg" alt="Dwi Jatmiko: Lecturer, Software Engineer, Cybersecurity, Penetration Tester" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Dwi Jatmiko 👋</h1>
+<h1 align="center">Hi, I'm Dwi Jatmiko ⚔️</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=720&lines=Lecturer+at+Universitas+Nurdin+Hamzah;Building+secure+full-stack+apps;Breaking+them+responsibly;Founder+of+Omnisaku+and+Dwigital;Beyond+the+walls" alt="Lecturer at Universitas Nurdin Hamzah · Building secure full-stack apps · Breaking them responsibly · Founder of Omnisaku and Dwigital" />
+</p>
 
 <p align="center">
   <strong>Lecturer · Software Engineer · Cybersecurity · Penetration Tester</strong><br/>
@@ -22,20 +26,20 @@
   <a href="https://github.com/omnisaku"><img src="https://img.shields.io/badge/Org-@omnisaku-181717?style=for-the-badge&logo=github&logoColor=white" alt="omnisaku" /></a>
 </p>
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
 I'm a lecturer at Universitas Nurdin Hamzah, a software engineer, and an information systems researcher. I build secure full-stack web applications, run cybersecurity assessments, and publish research indexed in **SINTA 2**. Some days it's the developer hat, some days the security hat. What matters is that the result is clean, usable, and responsible.
 
 Graduated with a **Master's in Information Systems (M.Kom)** from Universitas Dinamika Bangsa in 2026 (GPA 3.89), after earning a **Bachelor's in Information Systems (S.Kom)** from Universitas Nurdin Hamzah. Day to day I'm mostly in PHP/Laravel, running assessments with security tooling, and shipping digital products end to end.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-8%2B_roles-1b1b18?style=flat-square" alt="8+ roles" />
-  <img src="https://img.shields.io/badge/Projects-33-1b1b18?style=flat-square" alt="33 projects" />
-  <img src="https://img.shields.io/badge/Tech_Stack-99%2B-1b1b18?style=flat-square" alt="99+ tech stack" />
-  <img src="https://img.shields.io/badge/Certifications-11-1b1b18?style=flat-square" alt="11 certifications" />
+  <img src="https://img.shields.io/badge/Experience-8%2B_roles-b91c1c?style=for-the-badge&labelColor=14070d" alt="8+ roles" />
+  <img src="https://img.shields.io/badge/Projects-33-f59e0b?style=for-the-badge&labelColor=14070d" alt="33 projects" />
+  <img src="https://img.shields.io/badge/Tech_Stack-99%2B-2563eb?style=for-the-badge&labelColor=14070d" alt="99+ tech stack" />
+  <img src="https://img.shields.io/badge/Certifications-11-15803d?style=for-the-badge&labelColor=14070d" alt="11 certifications" />
 </p>
 
-### 🛠️ What I do
+### ⚔️ What I do · <sub><i>Scout duties</i></sub>
 
 - **Web & app development**: websites, web apps, and information systems built to a sensible security standard
 - **Penetration testing**: application and IT infrastructure security testing, finding the gaps before someone else does
@@ -43,9 +47,9 @@ Graduated with a **Master's in Information Systems (M.Kom)** from Universitas Di
 - **Side ventures**: building and running digital products end to end: [Omnisaku](https://omnisaku.com) (with [Sakuplay](https://sakuplay.id) for games), [Dwigital](https://dwigital.id), [Warung Dwi](https://warungdwi.com) and [WujudKode](https://wujudkode.id) (IT services studio)
 - **Civic tech**: founding and building public-service systems with university teams for the Jambi Smart City Application Challenge 2026
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
-### 🚀 Projects
+### 🏰 Projects · <sub><i>Expeditions beyond the walls</i></sub>
 
 | Project                            | Role                                    | Summary                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Link                                                                                  |
 | ---------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
@@ -113,18 +117,18 @@ Some client work stays private for confidentiality reasons.
 
 </details>
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
-### 🏢 Organizations
+### 🛡️ Organizations · <sub><i>Regiments</i></sub>
 
 | Org                                                  | What it is                                     | Repositories                                                                                                                                                                |
 | ---------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [**@omnisaku**](https://github.com/omnisaku)         | Japanese-themed digital commerce venture       | `omnisaku` (storefront, member and reseller system, admin panel, public API, website rental, `token-checker` Next.js app), `sakuplay` (game top-up and rank boosting store) |
 | [**@ciptareka-id**](https://github.com/ciptareka-id) | Product studio for client and in-house systems | `toko-dwigital` (Dwigital commerce platform), `eberkah` (boarding school management), `Toko-Digital`                                                                        |
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
-### 💻 Tech Stack
+### 🗡️ Tech Stack · <sub><i>Gear loadout</i></sub>
 
 **Languages**
 
@@ -231,9 +235,9 @@ Some client work stays private for confidentiality reasons.
 
 The full, always up to date **99-item stack**, grouped exactly as above, lives on my portfolio: **[dwijatmiko.my.id](https://dwijatmiko.my.id/#skills)**
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats · <sub><i>Scouting report</i></sub>
 
 <p align="center">
   <img src="./profile/stats.svg" alt="GitHub Stats" height="165" />
@@ -242,9 +246,9 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 
 <sup>Generated by a scheduled GitHub Action (`.github/workflows/grs.yml`) instead of the public `github-readme-stats.vercel.app` demo, which is frequently rate-limited/paused.</sup>
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
-### 💼 Experience
+### 🎖️ Experience · <sub><i>Service record</i></sub>
 
 - **Lecturer**: Universitas Nurdin Hamzah, Jambi _(Sep 2026 - Present, part-time, hybrid)_
 - **Information Technology Specialist**: Kementerian Haji dan Umrah Provinsi Jambi _(Aug 2026 - Present, seasonal, hybrid)_
@@ -256,14 +260,14 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 - **Vulnerability Assessment**: PTA Jambi _(2025)_
 - **Programmer**: Rumah Sakit Baiturrahim, Jambi _(2024, on-site)_
 
-### 🎓 Education & Research
+### 🎓 Education & Research · <sub><i>Training corps</i></sub>
 
 - 🎓 **Master's in Information Systems (M.Kom)**: Universitas Dinamika Bangsa _(Oct 2024 - Nov 2026)_, GPA 3.89
 - 🎓 **Bachelor's in Information Systems (S.Kom)**: Universitas Nurdin Hamzah _(2020 - 2024)_
 - 🏅 Cambridge Assessment Scholarship: University of Cambridge _(2018)_
 - 📄 Publication indexed **SINTA 2**: _"Laboratory Assistant Selection Using Fuzzy BWM and Fuzzy TOPSIS with Sensitivity Analysis and Monte Carlo Simulation"_, Jurnal Teknik Informatika (JUTIF), Vol. 7 No. 4, Aug 2026
 
-### 📜 Certifications (11 total, highlights below)
+### 📜 Certifications · <sub><i>Insignia</i></sub> <sup>(11 total, highlights below)</sup>
 
 - BNSP · LSP Teknologi Digital: **Junior Web Developer** Competency Certificate _(2025)_
 - UNAMA Language Center: **TOEFL Certificate of Achievement**, score 600 _(2026)_
@@ -273,9 +277,9 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 
 Full list of 11 certifications: **[dwijatmiko.my.id/#certifications](https://dwijatmiko.my.id/#certifications)**
 
----
+<img src="./aot/divider.svg" alt="" width="100%" />
 
-### 📍 A bit of context
+### 🕊️ A bit of context · <sub><i>Back inside the walls</i></sub>
 
 - 📍 Based in **Jambi, Indonesia** · open to remote / freelance work
 - 🏢 GitHub organizations: [@omnisaku](https://github.com/omnisaku) · [@ciptareka-id](https://github.com/ciptareka-id)
@@ -283,3 +287,7 @@ Full list of 11 certifications: **[dwijatmiko.my.id/#certifications](https://dwi
 
 For the full profile, services, and visual portfolio: **[dwijatmiko.my.id](https://dwijatmiko.my.id)**
 Feel free to reach out to say hi, collaborate, or request a security assessment. 🤝
+
+<p align="center">
+  <img src="./aot/footer.svg" alt="Beyond the walls. Thanks for scouting my profile." width="100%" />
+</p>

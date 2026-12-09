@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Dwi Jatmiko</title>
+  <desc id="desc">Animated banner: a giant with glowing eyes rises over a stone wall at sunset while a scout flies across the sky. Lecturer, Software Engineer, Cybersecurity, Penetration Tester.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14070d" />
+      <stop offset="0.4" stop-color="#4c0d1b" />
+      <stop offset="0.75" stop-color="#b4380f" />
+      <stop offset="1" stop-color="#f59e0b" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde68a" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#fbbf24" />
+      <stop offset="0.5" stop-color="#fff7d6" />
+      <stop offset="1" stop-color="#f97316" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2f2b" />
+      <stop offset="1" stop-color="#16100e" />
+    </linearGradient>
+    <pattern id="bricks" width="80" height="40" patternUnits="userSpaceOnUse">
+      <rect width="80" height="40" fill="#2b221d" />
+      <path d="M0 0H80M0 20H80M40 0V20M0 20V40" stroke="#17110e" stroke-width="2" />
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+  </defs>
+  <style>
+    .rise{animation:rise 2.6s cubic-bezier(.2,.7,.2,1) .2s both}
+    .bob{animation:bob 6s ease-in-out 2.8s infinite}
+    .eye{animation:pulse 2.4s ease-in-out infinite}
+    .crack{animation:pulse 3.2s ease-in-out infinite}
+    .steam{transform-box:fill-box;transform-origin:center;animation:steam 5s ease-out infinite;opacity:0}
+    .ember{animation:ember 6s linear infinite;opacity:0}
+    .crest{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+    .fade{animation:fade 1.2s ease-out both}
+    .grip{animation:fade .8s ease-out 2.4s both}
+    .flash{animation:flash 9s linear infinite;opacity:0}
+    @keyframes rise{from{transform:translateY(200px)}}
+    @keyframes bob{50%{transform:translateY(-6px)}}
+    @keyframes pulse{50%{opacity:.4}}
+    @keyframes steam{0%{opacity:0;transform:translate(0,0) scale(.6)}20%{opacity:.5}100%{opacity:0;transform:translate(-30px,-110px) scale(2.2)}}
+    @keyframes ember{0%{opacity:0;transform:translateY(0)}10%{opacity:1}100%{opacity:0;transform:translateY(-260px)}}
+    @keyframes float{50%{transform:translateY(-8px) rotate(-2deg)}}
+    @keyframes fade{from{opacity:0;transform:translateY(16px)}}
+    @keyframes flash{0%,93%,100%{opacity:0}94%{opacity:.3}95%{opacity:.05}96%{opacity:.22}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+
+  <rect width="1200" height="420" fill="url(#sky)" />
+  <rect class="flash" width="1200" height="420" fill="#fff7d6" />
+  <circle cx="890" cy="250" r="270" fill="url(#glow)" />
+  <path d="M0 300L90 255L170 280L260 240L360 285L470 250L560 290L660 262L760 300Z" fill="#3b0d14" opacity=".55" />
+
+  <!-- Scout dengan gear gantung, rute di atas teks supaya judul tetap terbaca -->
+  <g>
+    <path d="M-34 4H-80" stroke="#fde68a" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" />
+    <path d="M-6 -2L-30 10L-8 7Z" fill="#15803d" />
+    <circle r="4.5" fill="#0f172a" />
+    <rect x="-3" y="3" width="6" height="11" rx="2" fill="#0f172a" />
+    <path d="M2 6L26 -26M2 6L34 -14" stroke="#e2e8f0" stroke-width=".8" stroke-opacity=".7" />
+    <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" path="M-80 70C200 30 420 105 640 60S1000 20 1290 80" />
+  </g>
+
+  <!-- Raksasa: siluet batu dengan retakan bara, naik dari balik tembok -->
+  <g transform="translate(40 0)">
+    <g class="rise">
+      <g class="bob">
+        <path d="M700 320C700 230 730 150 790 128L800 96L822 122C832 120 868 120 878 122L900 96L910 128C970 150 1000 230 1000 320Z" fill="url(#stone)" stroke="#0b0706" stroke-width="3" />
+        <g class="crack" fill="none" stroke="#f97316" stroke-width="2.5" stroke-linecap="round">
+          <path d="M760 170L778 200L768 232L786 262" />
+          <path d="M940 170L922 204L934 236L916 270" />
+          <path d="M850 132L846 160L856 182" />
+        </g>
+        <path d="M772 212C805 196 830 200 850 214C870 200 895 196 928 212L928 226C895 216 870 218 850 230C830 218 805 216 772 226Z" fill="#0b0706" />
+        <ellipse cx="808" cy="242" rx="24" ry="13" fill="#0b0706" />
+        <ellipse cx="892" cy="242" rx="24" ry="13" fill="#0b0706" />
+        <g class="eye">
+          <ellipse cx="808" cy="242" rx="15" ry="7" fill="#fde047" filter="url(#blur)" />
+          <ellipse cx="892" cy="242" rx="15" ry="7" fill="#fde047" filter="url(#blur)" />
+          <circle cx="808" cy="242" r="4.5" fill="#fffbeb" />
+          <circle cx="892" cy="242" r="4.5" fill="#fffbeb" />
+        </g>
+        <path d="M800 280C830 270 870 270 900 280" stroke="#f97316" stroke-width="3" fill="none" class="crack" />
+        <g fill="#fef3c7">
+          <circle class="steam" cx="770" cy="150" r="20" style="animation-delay:2.6s" />
+          <circle class="steam" cx="850" cy="110" r="24" style="animation-delay:3.4s" />
+          <circle class="steam" cx="930" cy="150" r="20" style="animation-delay:4.1s" />
+          <circle class="steam" cx="725" cy="230" r="18" style="animation-delay:4.8s" />
+          <circle class="steam" cx="980" cy="230" r="18" style="animation-delay:5.5s" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Tembok -->
+  <rect y="300" width="1200" height="120" fill="url(#bricks)" />
+  <rect y="290" width="1200" height="12" fill="#3d3029" />
+  <rect y="302" width="1200" height="4" fill="#000" opacity=".35" />
+  <text x="600" y="378" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="24" letter-spacing="10" fill="#4a3b33" stroke="#120d0a" stroke-width="1">BEYOND THE WALLS · DWIJATMIKO.MY.ID</text>
+
+  <!-- Jari raksasa mencengkeram tembok -->
+  <g class="grip" transform="translate(40 0)" fill="url(#stone)" stroke="#0b0706" stroke-width="2">
+    <rect x="668" y="280" width="16" height="36" rx="8" />
+    <rect x="687" y="276" width="16" height="42" rx="8" />
+    <rect x="706" y="278" width="16" height="40" rx="8" />
+    <rect x="725" y="284" width="15" height="32" rx="7.5" />
+    <rect x="960" y="284" width="15" height="32" rx="7.5" />
+    <rect x="978" y="278" width="16" height="40" rx="8" />
+    <rect x="997" y="276" width="16" height="42" rx="8" />
+    <rect x="1016" y="280" width="16" height="36" rx="8" />
+  </g>
+
+  <!-- Crest orisinal: perisai dengan dua bilah bersilang -->
+  <g transform="translate(150 200)">
+    <g class="crest">
+      <path d="M0-80L64-64V6C64 50 34 74 0 90C-34 74-64 50-64 6V-64Z" fill="#7f1d1d" stroke="#fbbf24" stroke-width="4" />
+      <path d="M0-66L50-53V6C50 40 27 60 0 73C-27 60-50 40-50 6V-53Z" fill="none" stroke="#14070d" stroke-width="2" opacity=".6" />
+      <g stroke-linecap="round">
+        <path d="M-34-40L30 44" stroke="#e2e8f0" stroke-width="7" />
+        <path d="M34-40L-30 44" stroke="#93c5fd" stroke-width="7" />
+        <path d="M-40 30L-20 50M40 30L20 50" stroke="#fbbf24" stroke-width="6" />
+      </g>
+      <circle cy="2" r="13" fill="#14070d" stroke="#fbbf24" stroke-width="3" />
+      <path d="M0-6C5 0 6 5 0 11C-6 5-5 0 0-6Z" fill="#f97316" />
+    </g>
+  </g>
+
+  <!-- Teks, textLength menjaga lebar konsisten walau font fallback berbeda -->
+  <g font-family="Impact,'Arial Black',sans-serif">
+    <text class="fade" x="268" y="122" font-size="18" letter-spacing="6" fill="#fca5a5" textLength="300">SCOUT REGIMENT · JAMBI</text>
+    <text class="fade" style="animation-delay:.25s" x="264" y="200" font-size="74" fill="url(#gold)" stroke="#14070d" stroke-width="6" paint-order="stroke" textLength="440" lengthAdjust="spacingAndGlyphs">DWI JATMIKO</text>
+    <text class="fade" style="animation-delay:.5s" x="268" y="238" font-size="20" letter-spacing="4" fill="#fde68a" textLength="360">LECTURER · SOFTWARE ENGINEER</text>
+    <text class="fade" style="animation-delay:.7s" x="268" y="266" font-size="20" letter-spacing="4" fill="#fdba74" textLength="430">CYBERSECURITY · PENETRATION TESTER</text>
+  </g>
+
+  <g fill="#fb923c">
+    <circle class="ember" cx="80" cy="410" r="2.5" style="animation-delay:0s" />
+    <circle class="ember" cx="190" cy="410" r="2" style="animation-delay:1.2s" />
+    <circle class="ember" cx="320" cy="410" r="3" style="animation-delay:2.5s" />
+    <circle class="ember" cx="450" cy="410" r="2" style="animation-delay:.6s" />
+    <circle class="ember" cx="560" cy="410" r="2.5" style="animation-delay:3.3s" />
+    <circle class="ember" cx="660" cy="410" r="2" style="animation-delay:4.1s" />
+    <circle class="ember" cx="990" cy="410" r="3" style="animation-delay:1.8s" />
+    <circle class="ember" cx="1080" cy="410" r="2" style="animation-delay:2.9s" />
+    <circle class="ember" cx="1150" cy="410" r="2.5" style="animation-delay:5s" />
+  </g>
+</svg>

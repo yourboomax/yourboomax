@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#b91c1c" stop-opacity="0" />
+      <stop offset=".2" stop-color="#b91c1c" />
+      <stop offset=".5" stop-color="#f59e0b" />
+      <stop offset=".8" stop-color="#2563eb" />
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0" />
+      <stop offset=".5" stop-color="#fff" stop-opacity=".9" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .glint{animation:glint 3.5s ease-in-out infinite}
+    @keyframes glint{to{transform:translateX(1440px)}}
+    @media (prefers-reduced-motion:reduce){.glint{animation:none}}
+  </style>
+  <rect y="10" width="1200" height="4" rx="2" fill="url(#line)" />
+  <rect class="glint" x="-220" y="8" width="200" height="8" rx="4" fill="url(#shine)" />
+  <path d="M600 3L609 12L600 21L591 12Z" fill="#14070d" stroke="#f59e0b" stroke-width="2" />
+</svg>

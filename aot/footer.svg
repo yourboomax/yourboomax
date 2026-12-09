@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-labelledby="title">
+  <title id="title">Beyond the walls. Thanks for scouting my profile.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14070d" />
+      <stop offset="1" stop-color="#5c1020" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#fbbf24" />
+      <stop offset="0.5" stop-color="#fff7d6" />
+      <stop offset="1" stop-color="#f97316" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <style>
+    .draw{stroke-dasharray:600;animation:draw 7s ease-in-out infinite}
+    .ember{animation:ember 5s linear infinite;opacity:0}
+    @keyframes draw{0%{stroke-dashoffset:600;fill-opacity:0}45%{stroke-dashoffset:0;fill-opacity:0}60%,90%{stroke-dashoffset:0;fill-opacity:1}100%{stroke-dashoffset:0;fill-opacity:0}}
+    @keyframes ember{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(-140px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dasharray:none}}
+  </style>
+  <rect width="1200" height="180" rx="16" fill="url(#bg)" />
+  <path d="M0 150H1200V180H0Z" fill="#2b221d" />
+  <path d="M0 150H1200" stroke="#3d3029" stroke-width="6" />
+  <g font-family="Impact,'Arial Black',sans-serif" text-anchor="middle">
+    <text class="draw" x="600" y="92" font-size="64" fill="url(#gold)" stroke="#fbbf24" stroke-width="2" textLength="640" lengthAdjust="spacingAndGlyphs">BEYOND THE WALLS</text>
+    <text x="600" y="130" font-size="18" letter-spacing="3" fill="#fca5a5" textLength="440">THANKS FOR SCOUTING MY PROFILE</text>
+  </g>
+  <g fill="#fb923c">
+    <circle class="ember" cx="120" cy="170" r="2.5" />
+    <circle class="ember" cx="300" cy="170" r="2" style="animation-delay:1.4s" />
+    <circle class="ember" cx="880" cy="170" r="3" style="animation-delay:2.6s" />
+    <circle class="ember" cx="1060" cy="170" r="2" style="animation-delay:.8s" />
+  </g>
+</svg>

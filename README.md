@@ -8,6 +8,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=720&lines=Lecturer+at+Universitas+Nurdin+Hamzah;Building+secure+full-stack+apps;Breaking+them+responsibly;Founder+of+Omnisaku+and+Dwigital;Beyond+the+walls" alt="Lecturer at Universitas Nurdin Hamzah · Building secure full-stack apps · Breaking them responsibly · Founder of Omnisaku and Dwigital" />
 </p>
 
+<!-- GIF resmi Funimation di GIPHY, di-hotlink (bukan disalin ke repo) supaya tetap di bawah lisensi embed GIPHY -->
+<p align="center">
+  <a href="https://giphy.com/gifs/funimation-attack-on-titan-3o7btSjkHuXP5NIIco"><img src="https://media.giphy.com/media/3o7btSjkHuXP5NIIco/200.gif" alt="Attack on Titan salute" height="120" /></a>
+  <a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-3o7buiXTKpaF9KS92g"><img src="https://media.giphy.com/media/3o7buiXTKpaF9KS92g/200.gif" alt="Attack on Titan ODM gear" height="120" /></a>
+  <a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-3o7bu6m6ZHinKHonQs"><img src="https://media.giphy.com/media/3o7bu6m6ZHinKHonQs/200.gif" alt="Attack on Titan titans" height="120" /></a>
+  <br/><sub>GIFs by <a href="https://giphy.com/funimation">Funimation</a> via GIPHY</sub>
+</p>
+
 <p align="center">
   <strong>Lecturer · Software Engineer · Cybersecurity · Penetration Tester</strong><br/>
   Jambi, Indonesia · Open to Work · Hybrid / Remote

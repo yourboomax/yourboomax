@@ -1,7 +1,7 @@
 """Bangun tembok hidup README: aot/wall-pillar.svg dan aot/wall-base.svg.
 
 Di README, banner.webp jadi puncak tembok. Di bawahnya satu baris pilar dan
-jendela berisi GIF/video resmi yang di-hotlink, lalu wall-base.svg sebagai dasar
+jendela berisi GIF resmi yang di-hotlink, lalu wall-base.svg sebagai dasar
 tembok dengan plakat untuk tiap jendela. Lebar di README harus sama dengan
 PILLAR_PCT dan WINDOW_PCT di sini, jadi ubah keduanya bersamaan:
 
@@ -29,7 +29,6 @@ DEEP = "#10120f"
 IVORY = "#f2ebd9"
 COPPER = "#d5966d"
 COPPER_LIGHT = "#ecba92"
-DARK_RED = "#8d3c36"
 STONE_DARK = "#211c16"
 STONE_JOINT = "#0e0c09"
 STONE_LEDGE = "#2f2820"
@@ -41,19 +40,13 @@ WINDOW_PCT = 30.04
 WINDOW_RATIO = 16 / 9  # semua GIF jendela 480x270
 WINDOW_HEIGHT_PCT = WINDOW_PCT / WINDOW_RATIO
 
-PANELS = (
-    ("video", "WATCH VIDEO"),
-    ("plain", "SCALING THE WALL"),
-    ("plain", "TITANS AT THE WALL"),
-)
+PANELS = ("THE COLOSSAL TITAN", "SCALING THE WALL", "TITANS AT THE WALL")
 
 # wall-base.svg digambar dalam satuan 1200 = lebar penuh, jadi 1% = 12 satuan.
 BASE_W, BASE_H = 1200, 90
 UNIT = BASE_W / 100
 PLAQUE_W, PLAQUE_H, PLAQUE_Y = 330, 38, 34
-ICON_R = 11
-# Ruang teks di dalam plakat: plakat video dikurangi ikon putar di kirinya.
-TEXT_ROOM = {"video": PLAQUE_W - 76, "plain": PLAQUE_W - 64}
+TEXT_ROOM = PLAQUE_W - 64  # sisakan ruang untuk belah ketupat di kedua ujung
 FONT_MAX, FONT_MIN, TRACKING_EM = 22.0, 12.0, 0.12
 
 PILLAR_W = 24
@@ -86,7 +79,7 @@ def common_font_size(font_bytes):
     """Satu ukuran untuk semua plakat: yang terbesar yang masih muat di semuanya."""
     size = FONT_MAX
     while size > FONT_MIN and any(
-        text_width(font_bytes, text, size) > TEXT_ROOM[kind] for kind, text in PANELS
+        text_width(font_bytes, text, size) > TEXT_ROOM for text in PANELS
     ):
         size -= 0.5
     return size
@@ -102,18 +95,8 @@ def text_el(font_bytes, text, x, size, fill):
     )
 
 
-def plaque(font_bytes, kind, text, cx, size):
+def plaque(font_bytes, text, cx, size):
     x0, y0 = cx - PLAQUE_W / 2, PLAQUE_Y - PLAQUE_H / 2
-    if kind == "video":
-        # Merah seperti tombol pemutar supaya jelas panel ini klip, bukan GIF biasa.
-        icon_x = x0 + 26
-        return f"""  <g>
-    <rect x="{x0:.2f}" y="{y0}" width="{PLAQUE_W}" height="{PLAQUE_H}" rx="4" fill="url(#video)" stroke="{COPPER_LIGHT}" stroke-opacity=".7" stroke-width="1.2" />
-    <circle class="ring" cx="{icon_x:.2f}" cy="{PLAQUE_Y}" r="{ICON_R}" fill="none" stroke="{IVORY}" stroke-width="1.6" />
-    <circle cx="{icon_x:.2f}" cy="{PLAQUE_Y}" r="{ICON_R}" fill="{IVORY}" />
-    <path class="play" d="M{icon_x - 3.5:.2f} {PLAQUE_Y - 6}L{icon_x + 6.5:.2f} {PLAQUE_Y}L{icon_x - 3.5:.2f} {PLAQUE_Y + 6}Z" fill="{DARK_RED}" />
-    {text_el(font_bytes, text, cx + 19, size, IVORY)}
-  </g>"""
     return f"""  <g>
     <rect x="{x0:.2f}" y="{y0}" width="{PLAQUE_W}" height="{PLAQUE_H}" rx="4" fill="{DEEP}" fill-opacity=".92" stroke="{COPPER}" stroke-width="1.2" />
     <rect x="{x0 + 12:.2f}" y="{PLAQUE_Y - 2.5}" width="5" height="5" fill="{COPPER}" transform="rotate(45 {x0 + 14.5:.2f} {PLAQUE_Y})" />
@@ -126,8 +109,8 @@ def build_base(font_bytes):
     font_b64 = base64.b64encode(font_bytes).decode()
     size = common_font_size(font_bytes)
     plaques = "\n".join(
-        plaque(font_bytes, kind, text, cx, size)
-        for (kind, text), cx in zip(PANELS, window_centers())
+        plaque(font_bytes, text, cx, size)
+        for text, cx in zip(PANELS, window_centers())
     )
     # Sudut bingkai meniru frame() di build_banner.py (inset 14, lengan 34 per 1280).
     inset, arm = 14 / 1280 * BASE_W, 34 / 1280 * BASE_W
@@ -150,17 +133,13 @@ def build_base(font_bytes):
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {BASE_W} {BASE_H}" width="{BASE_W}" height="{BASE_H}" role="img" aria-labelledby="title">
   <!-- Dibuat oleh aot/build_wall.py; ubah skripnya, bukan berkas ini. -->
-  <title id="title">Wall panels: {" · ".join(text.title() for _, text in PANELS)}</title>
+  <title id="title">Wall panels: {" · ".join(text.title() for text in PANELS)}</title>
   <defs>
     <pattern id="stone" width="128" height="26" patternUnits="userSpaceOnUse">
       <rect width="128" height="26" fill="{STONE_DARK}" />
       <path d="M0 0H128M0 13H128M40 0V13M104 0V13M8 13V26M72 13V26" stroke="{STONE_JOINT}" stroke-width="1.6" />
       <path d="M0 1.5H128M0 14.5H128" stroke="{COPPER_LIGHT}" stroke-opacity=".05" />
     </pattern>
-    <linearGradient id="video" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#a5463f" />
-      <stop offset="1" stop-color="#5b2622" />
-    </linearGradient>
     <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="{DEEP}" stop-opacity="0" />
       <stop offset="1" stop-color="{DEEP}" stop-opacity=".7" />
@@ -169,11 +148,7 @@ def build_base(font_bytes):
   <style>
     @font-face{{font-family:"Cinzel";src:url(data:font/woff2;base64,{font_b64}) format("woff2");font-weight:400 900}}
     text{{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:700}}
-    .play{{transform-box:fill-box;transform-origin:center;animation:play 1.6s ease-in-out infinite}}
-    .ring{{transform-box:fill-box;transform-origin:center;animation:ring 1.6s ease-out infinite}}
     .ember{{animation:ember 5s linear infinite;opacity:0}}
-    @keyframes play{{50%{{transform:scale(1.15)}}}}
-    @keyframes ring{{0%{{opacity:.8;transform:scale(1)}}100%{{opacity:0;transform:scale(1.9)}}}}
     @keyframes ember{{0%{{opacity:0;transform:translateY(0)}}15%{{opacity:1}}100%{{opacity:0;transform:translateY(-80px)}}}}
     @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
   </style>

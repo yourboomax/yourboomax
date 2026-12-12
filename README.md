@@ -1,16 +1,16 @@
 <!--
-  Tembok hidup: banner.webp = puncak tembok, baris tengah = badan tembok berjendela, wall-base.svg = dasar tembok.
+  Tembok hidup: banner.webp (beranimasi, dibuat aot/build_banner.py) = puncak tembok,
+  baris tengah = badan tembok berjendela, wall-base.svg = dasar tembok.
   - Jendela diisi GIF resmi Funimation tanpa watermark, di-hotlink dari GIPHY (bukan disalin ke repo).
-  - Jendela kiri membuka klip resmi di YouTube: GitHub membuang tag <video> dari sumber luar, jadi GIF jadi pratinjau videonya.
   - Lebar 2.4% (pilar) dan 30.04% (jendela 16:9) harus sama dengan PILLAR_PCT/WINDOW_PCT di aot/build_wall.py supaya tingginya sama.
   - align="top" menghapus celah baseline di bawah tiap baris gambar sehingga tembok menyambung.
   - Baris tengah harus satu baris tanpa spasi: spasi antar-tag jadi celah dan bisa membuat jendela turun baris.
 -->
 <p align="center">
   <img src="./aot/banner.webp" alt="Dwi Jatmiko: Lecturer, Software Engineer, Cybersecurity, Penetration Tester" width="100%" align="top" /><br/>
-  <img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><a href="https://www.youtube.com/watch?v=soi9K7XAb8k"><img src="https://media.giphy.com/media/l0Iyoy5VglR6QKJiw/giphy.gif" alt="Video: Eren takes on the Colossal Titan, official Attack on Titan clip on YouTube" width="30.04%" align="top" /></a><img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l0IybALhvyJCHQ6qc"><img src="https://media.giphy.com/media/l0IybALhvyJCHQ6qc/giphy.gif" alt="Scouts anchor their ODM gear into the wall and run up it" width="30.04%" align="top" /></a><img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-3ohze0lD0Cqrto1dxS"><img src="https://media.giphy.com/media/3ohze0lD0Cqrto1dxS/giphy.gif" alt="Titans march across the plains toward the wall" width="30.04%" align="top" /></a><img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><br/>
-  <img src="./aot/wall-base.svg" alt="Wall panels: watch video, scaling the wall, titans at the wall" width="100%" align="top" /><br/>
-  <sub>▶ Video: <a href="https://www.youtube.com/watch?v=soi9K7XAb8k">official clip</a> by Crunchyroll · GIFs by <a href="https://giphy.com/funimation">Funimation</a> via GIPHY</sub>
+  <img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l0Iyoy5VglR6QKJiw"><img src="https://media.giphy.com/media/l0Iyoy5VglR6QKJiw/giphy.gif" alt="Eren slashes at the Colossal Titan through its steam" width="30.04%" align="top" /></a><img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l0IybALhvyJCHQ6qc"><img src="https://media.giphy.com/media/l0IybALhvyJCHQ6qc/giphy.gif" alt="Scouts anchor their ODM gear into the wall and run up it" width="30.04%" align="top" /></a><img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><a href="https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-3ohze0lD0Cqrto1dxS"><img src="https://media.giphy.com/media/3ohze0lD0Cqrto1dxS/giphy.gif" alt="Titans march across the plains toward the wall" width="30.04%" align="top" /></a><img src="./aot/wall-pillar.svg" alt="" width="2.4%" align="top" /><br/>
+  <img src="./aot/wall-base.svg" alt="Wall panels: the Colossal Titan, scaling the wall, titans at the wall" width="100%" align="top" /><br/>
+  <sub>GIFs by <a href="https://giphy.com/funimation">Funimation</a> via GIPHY</sub>
 </p>
 
 <h1 align="center">Hi, I'm Dwi Jatmiko ⚔️</h1>

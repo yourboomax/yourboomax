@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./aot/banner.svg" alt="Dwi Jatmiko: Lecturer, Software Engineer, Cybersecurity, Penetration Tester" width="100%" />
+  <img src="./aot/banner.webp" alt="Dwi Jatmiko: Lecturer, Software Engineer, Cybersecurity, Penetration Tester" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Dwi Jatmiko ⚔️</h1>

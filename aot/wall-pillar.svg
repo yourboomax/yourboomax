@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 168.975" width="24" height="168.975" role="presentation">
+  <!-- Dibuat oleh aot/build_wall.py. Rasio dikunci ke jendela 30.04% (16:9) dan pilar 2.4% di README supaya tingginya sama. -->
+  <defs>
+    <pattern id="stone" width="24" height="56.325" patternUnits="userSpaceOnUse">
+      <rect width="24" height="56.325" fill="#211c16" />
+      <path d="M0 0H24M0 28.162H24M12 0V28.162" stroke="#0e0c09" stroke-width="1.4" />
+      <path d="M0 1.2H24M0 29.362H24" stroke="#ecba92" stroke-opacity=".05" />
+    </pattern>
+    <linearGradient id="reveal" x1="0" x2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".6" />
+      <stop offset=".25" stop-color="#000" stop-opacity="0" />
+      <stop offset=".75" stop-color="#000" stop-opacity="0" />
+      <stop offset="1" stop-color="#000" stop-opacity=".6" />
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ecba92" stop-opacity=".5" />
+      <stop offset="1" stop-color="#d5966d" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .9s ease-in-out infinite alternate}
+    .halo{animation:halo 1.8s ease-in-out infinite alternate}
+    @keyframes flicker{50%{transform:scale(.85,1.12) skewX(-6deg)}100%{transform:scale(1.08,.92) skewX(5deg)}}
+    @keyframes halo{to{opacity:.45}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="24" height="168.975" fill="url(#stone)" />
+  <rect width="24" height="168.975" fill="url(#reveal)" />
+  <circle class="halo" cx="12" cy="34" r="14" fill="url(#glow)" />
+  <path d="M9 44H15L13.5 56H10.5Z" fill="#0e0c09" />
+  <rect x="8" y="42" width="8" height="3" rx="1" fill="#2f2820" />
+  <path class="flame" d="M12 26C15.5 31 16 35 15 38C14.4 40.5 13.3 42 12 42C10.7 42 9.6 40.5 9 38C8 35 8.5 31 12 26Z" fill="#d5966d" />
+  <path class="flame" d="M12 32C13.6 35 13.8 37.5 13.2 39.4C12.9 40.6 12.5 41.2 12 41.2C11.5 41.2 11.1 40.6 10.8 39.4C10.2 37.5 10.4 35 12 32Z" fill="#f2ebd9" />
+</svg>

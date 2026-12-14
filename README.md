@@ -13,6 +13,11 @@
   <sub>GIFs by <a href="https://giphy.com/funimation">Funimation</a> via GIPHY</sub>
 </p>
 
+<!-- Kartu statistik Claude Code: SVG di gist ditimpa collector terjadwal. URL raw sengaja tanpa SHA commit supaya selalu versi terbaru; gist mengirim Cache-Control max-age=300 dan proxy gambar GitHub mengikutinya. -->
+<p align="center">
+  <a href="https://gist.github.com/yourboomax/a410dd12d331a31c660f752ee29f8e89"><img src="https://gist.githubusercontent.com/yourboomax/a410dd12d331a31c660f752ee29f8e89/raw/claude-stats.svg" alt="Claude Code stats" width="840" /></a>
+</p>
+
 <h1 align="center">Hi, I'm Dwi Jatmiko ⚔️</h1>
 
 <p align="center">

@@ -221,19 +221,20 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 ### 🎖️ Experience · <sub><i>Service record</i></sub>
 
 - **Lecturer**: Universitas Nurdin Hamzah, Jambi _(Sep 2026 - Present, part-time, hybrid)_
-- **Information Technology Specialist**: Kementerian Haji dan Umrah Provinsi Jambi _(Aug 2026 - Present, seasonal, hybrid)_
-- **Owner**: Warung Dwi _(2026 - Present, Jambi / Remote)_
-- **Owner & Developer**: WujudKode _(2026 - Present, Jambi / Remote)_
-- **Founder & Full-stack Developer**: Omnisaku _(2026 - Present, Jambi / Remote)_
-- **Founder & Developer**: Dwigital _(2025 - Present, Jambi)_
+- **Information Technology Specialist**: Kementerian Haji dan Umrah Provinsi Jambi _(Aug 2026 - Dec 2026, seasonal, hybrid)_
+- **Founder & Full-stack Developer**: Omnisaku _(Jan 2026 - Present, Jambi / Remote)_
+- **Owner & Developer**: WujudKode _(Jan 2026 - Present, Jambi / Remote)_
+- **Owner**: Warung Dwi _(Jan 2026 - Present, Jambi / Remote)_
 - **Founder & Lead Developer**: RANTARA and Jambi Bus Kito, Jambi Smart City Application Challenge 2026 _(2026)_
-- **Vulnerability Assessment**: PTA Jambi _(2025)_
-- **Programmer**: Rumah Sakit Baiturrahim, Jambi _(2024, on-site)_
+- **Founder & Developer**: Dwigital _(Apr 2025 - Present, Jambi)_
+- **Cyber Security Analyst**: Ciptareka, software house _(Apr 2025 - Present, Jambi)_
+- **Security Assessor**: PTA Jambi _(Oct 2025, freelance)_
+- **Programmer**: Rumah Sakit Baiturrahim, Jambi _(Jan 2024 - Jun 2024, on-site)_
 
 ### 🎓 Education & Research · <sub><i>Training corps</i></sub>
 
 - 🎓 **Master's in Information Systems (M.Kom)**: Universitas Dinamika Bangsa _(Oct 2024 - Nov 2026)_, GPA 3.89
-- 🎓 **Bachelor's in Information Systems (S.Kom)**: Universitas Nurdin Hamzah _(2020 - 2024)_
+- 🎓 **Bachelor's in Information Systems (S.Kom)**: Universitas Nurdin Hamzah _(Aug 2020 - Dec 2024)_, GPA 3.85
 - 🏅 Cambridge Assessment Scholarship: University of Cambridge _(2018)_
 - 📄 Publication indexed **SINTA 2**: _"Laboratory Assistant Selection Using Fuzzy BWM and Fuzzy TOPSIS with Sensitivity Analysis and Monte Carlo Simulation"_, Jurnal Teknik Informatika (JUTIF), Vol. 7 No. 4, Aug 2026
 

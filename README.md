@@ -225,11 +225,19 @@ The full, always up to date **99-item stack**, grouped exactly as above, lives o
 - **Founder & Full-stack Developer**: Omnisaku _(Jan 2026 - Present, Jambi / Remote)_
 - **Owner & Developer**: WujudKode _(Jan 2026 - Present, Jambi / Remote)_
 - **Owner**: Warung Dwi _(Jan 2026 - Present, Jambi / Remote)_
-- **Founder & Lead Developer**: RANTARA and Jambi Bus Kito, Jambi Smart City Application Challenge 2026 _(2026)_
+- **Founder & Lead Developer**: RANTARA (1st place) and Jambi Bus Kito (2nd place), Jambi Smart City Application Challenge _(2026)_
 - **Founder & Developer**: Dwigital _(Apr 2025 - Present, Jambi)_
 - **Cyber Security Analyst**: Ciptareka, software house _(Apr 2025 - Present, Jambi)_
 - **Security Assessor**: PTA Jambi _(Oct 2025, freelance)_
 - **Programmer**: Rumah Sakit Baiturrahim, Jambi _(Jan 2024 - Jun 2024, on-site)_
+
+### 🏆 Competitions · <sub><i>Battle honors</i></sub>
+
+Lecturer by day, competitor by hobby. I join hackathons and IT business competitions, solo or with a team, and I am open to mentoring student teams.
+
+- 🥇 **1st place**: RANTARA, Jambi Smart City Application Challenge _(2026)_
+- 🥈 **2nd place**: Jambi Bus Kito, Jambi Smart City Application Challenge _(2026)_
+- 🎯 **Now competing**: Nebius AI Builder Hackathon and Twilio Voice AI Hackathon _(2027)_
 
 ### 🎓 Education & Research · <sub><i>Training corps</i></sub>
 

@@ -237,7 +237,6 @@ Lecturer by day, competitor by hobby. I join hackathons and IT business competit
 
 - 🥇 **1st place**: RANTARA, Jambi Smart City Application Challenge _(2026)_
 - 🥈 **2nd place**: Jambi Bus Kito, Jambi Smart City Application Challenge _(2026)_
-- 🎯 **Now competing**: Nebius AI Builder Hackathon and Twilio Voice AI Hackathon _(2027)_
 
 ### 🎓 Education & Research · <sub><i>Training corps</i></sub>
 

@@ -173,7 +173,7 @@ Some client work stays private for confidentiality reasons.
 **Languages**
 
 <p>
-  <img src="./aot/stack-languages.svg" alt="PHP, Python, JavaScript, TypeScript, Kotlin, Rust, HTML5, CSS3, Bash, PowerShell, SQL" />
+  <img src="./aot/stack-languages.svg" alt="PHP, Python, JavaScript, TypeScript, Kotlin, Rust, C++, HTML5, CSS3, Bash, PowerShell, SQL" />
 </p>
 
 **Frameworks & Libraries**

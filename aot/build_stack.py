@@ -23,7 +23,7 @@ RAW = "https://raw.githubusercontent.com/"
 
 # kategori: (ID skillicons, [(nama, sumber)])
 STACK = {
-    "languages": ("php,py,js,ts,kotlin,rust,html,css,bash,powershell", [("SQL", "own:sql")]),
+    "languages": ("php,py,js,ts,kotlin,rust,cpp,html,css,bash,powershell", [("SQL", "own:sql")]),
     "frameworks": (
         "laravel,alpinejs,react,nextjs,vue,nodejs,express,nestjs,prisma,tailwind,bootstrap,sass,jquery,vite,threejs",
         [
@@ -82,7 +82,7 @@ STACK = {
 # Nama tampilan untuk alt text
 NAMES = {
     "php": "PHP", "py": "Python", "js": "JavaScript", "ts": "TypeScript", "kotlin": "Kotlin",
-    "rust": "Rust", "html": "HTML5", "css": "CSS3", "bash": "Bash", "powershell": "PowerShell",
+    "rust": "Rust", "cpp": "C++", "html": "HTML5", "css": "CSS3", "bash": "Bash", "powershell": "PowerShell",
     "laravel": "Laravel", "alpinejs": "Alpine.js",
     "react": "React", "nextjs": "Next.js", "vue": "Vue.js", "nodejs": "Node.js", "express": "Express.js",
     "nestjs": "NestJS", "prisma": "Prisma", "tailwind": "Tailwind CSS", "bootstrap": "Bootstrap",

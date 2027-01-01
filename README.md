@@ -59,7 +59,7 @@ Graduated with a **Master's in Information Systems (M.Kom)** from Universitas Di
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-8%2B_roles-b91c1c?style=for-the-badge&labelColor=14070d" alt="8+ roles" />
   <img src="https://img.shields.io/badge/Projects-49-f59e0b?style=for-the-badge&labelColor=14070d" alt="49 projects" />
-  <img src="https://img.shields.io/badge/Tech_Stack-99%2B-2563eb?style=for-the-badge&labelColor=14070d" alt="99+ tech stack" />
+  <img src="https://img.shields.io/badge/Tech_Stack-100%2B-2563eb?style=for-the-badge&labelColor=14070d" alt="100+ tech stack" />
   <img src="https://img.shields.io/badge/Certifications-11-15803d?style=for-the-badge&labelColor=14070d" alt="11 certifications" />
 </p>
 
@@ -173,7 +173,7 @@ Some client work stays private for confidentiality reasons.
 **Languages**
 
 <p>
-  <img src="./aot/stack-languages.svg" alt="PHP, Python, JavaScript, TypeScript, Kotlin, HTML5, CSS3, Bash, SQL" />
+  <img src="./aot/stack-languages.svg" alt="PHP, Python, JavaScript, TypeScript, Kotlin, Rust, HTML5, CSS3, Bash, PowerShell, SQL" />
 </p>
 
 **Frameworks & Libraries**
@@ -206,7 +206,7 @@ Some client work stays private for confidentiality reasons.
   <img src="./aot/stack-testing.svg" alt="Jest, Selenium, PHPUnit, Pest, ESLint, Prettier, Puppeteer, Swagger, JWT, Gemini API, QRIS, Binance Pay, Web Push, GTFS" />
 </p>
 
-The full, always up to date **99-item stack**, grouped exactly as above, lives on my portfolio: **[dwijatmiko.my.id](https://dwijatmiko.my.id/#skills)**
+The full, always up to date **100+ item stack**, grouped exactly as above, lives on my portfolio: **[dwijatmiko.my.id](https://dwijatmiko.my.id/#skills)**
 
 <img src="./aot/divider.svg" alt="" width="100%" />
 
